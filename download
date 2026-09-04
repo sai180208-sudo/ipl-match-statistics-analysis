@@ -1,0 +1,7 @@
+*.log
+*.bak
+.DS_Store
+.vscode/
+.idea/
+*.sqlite3
+*.db
